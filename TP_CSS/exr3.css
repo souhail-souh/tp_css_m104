@@ -1,0 +1,19 @@
+div {
+    height: 30px;
+    margin-bottom: 8px;
+    background-color: #0070c0;
+    color: white;
+}
+.a { 
+  width: 5cm; }
+.b {
+  width: 2in; }
+.c { 
+  width: 100px; }
+.d { 
+  width: 72pt; }
+.e { 
+  width: 6pc; }
+.f { 
+  width: 30mm; 
+}
