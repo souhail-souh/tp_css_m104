@@ -2,3 +2,19 @@ body {
     font-family: Arial, sans-serif;
     font-size: 18px;
 }
+.serre {
+  line-height: 3ex; 
+  background-color: #fff3cd; 
+}
+.aere  { 
+  line-height: 4ex; 
+  background-color: #d4edda; 
+}
+.c20 { 
+  width: 20ch;
+  border: 2px solid #0070c0;
+}
+.c40 {
+  width: 40ch; 
+  border: 2px solid #e74c3c;
+}
