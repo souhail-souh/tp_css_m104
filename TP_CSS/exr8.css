@@ -1,0 +1,21 @@
+p {
+    width: 380px;
+    padding: 8px;
+    font-size: 20px;
+    border: 2px solid #0070c0;
+}
+#p1 { 
+  direction: ltr; 
+}
+#p2 { 
+  direction: rtl; 
+}
+#p3 { 
+  direction: rtl; 
+  background-color: #fff8e6; 
+}
+#p4 {
+    direction: rtl;
+    unicode-bidi: bidi-override;
+    background-color: #fdecea;
+}
