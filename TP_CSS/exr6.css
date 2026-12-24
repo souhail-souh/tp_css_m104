@@ -1,0 +1,29 @@
+body { 
+  margin: 0;
+  color: white;
+}
+h1 {
+    font-size: 6vmax;
+    color: #e74c3c;
+    text-align: center;
+    margin: 0;
+}
+.largeur { 
+  width: 50vw; 
+  background-color: blueviolet;
+}
+.hauteur {
+    width: 200px;
+    height: 30vh;
+    background-color: #0a64bd;
+  }
+.circle {
+    width: 20vmin;
+    height: 20vmin;
+    border-radius: 50%;
+    background-color: #3498db;
+}
+.grand { 
+  width: 50vmax; 
+  background-color: #16a085;
+}
