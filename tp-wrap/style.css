@@ -1,0 +1,14 @@
+.box{
+    display: flex;
+    margin: auto;
+    flex-wrap: wrap;
+}
+.box1{
+    margin: 10px;
+    flex-direction: column;
+    background-color: brown;
+    width: 100px;
+    height: 100px;
+    text-align:center;
+    
+}
