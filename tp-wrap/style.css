@@ -51,5 +51,6 @@
     width: 100px;
     height: 100px;
     text-align:center;
+    flex-grow: 2;
     
 }
